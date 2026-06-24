@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">COLLECTOR ESSENTIALS</title>
+<desc id="desc">Placeholder visual preto e prateado da hypetcg.</desc>
+<defs>
+  <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#55585e"/>
+    <stop offset=".22" stop-color="#f3f4f6"/>
+    <stop offset=".47" stop-color="#81848a"/>
+    <stop offset=".7" stop-color="#f8f8f8"/>
+    <stop offset="1" stop-color="#5f6268"/>
+  </linearGradient>
+  <radialGradient id="glow" cx="50%" cy="45%" r="60%">
+    <stop offset="0" stop-color="#34363b"/>
+    <stop offset=".55" stop-color="#111214"/>
+    <stop offset="1" stop-color="#050505"/>
+  </radialGradient>
+  <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="30"/>
+  </filter>
+</defs>
+<rect width="1200" height="900" fill="#050505"/>
+<rect width="1200" height="900" fill="url(#glow)"/>
+<circle cx="850" cy="240" r="210" fill="#e5e7eb" opacity=".07" filter="url(#shadow)"/>
+<path d="M80 105H1120M80 795H1120" stroke="#9a9da3" stroke-opacity=".38"/>
+<path d="M80 105V795M1120 105V795" stroke="#9a9da3" stroke-opacity=".18"/>
+<text x="88" y="170" fill="#b9bbc1" font-size="24" font-family="Arial, sans-serif" letter-spacing="8">04 / HYPE TCG</text>
+<g transform="translate(365 185)">
+  <rect x="0" y="0" width="470" height="540" rx="24" fill="#08090a" stroke="url(#metal)" stroke-width="3"/>
+  <rect x="28" y="28" width="414" height="74" rx="10" fill="#151619" stroke="#666970"/>
+  <rect x="52" y="134" width="366" height="276" rx="16" fill="#0d0e10" stroke="#34363a"/>
+  <circle cx="235" cy="272" r="100" fill="none" stroke="url(#metal)" stroke-width="2" opacity=".75"/>
+  <path d="M145 272H325M235 182V362" stroke="#8f9299" stroke-width="2" opacity=".48"/>
+  <rect x="52" y="443" width="260" height="12" rx="6" fill="#aeb0b5" opacity=".72"/>
+  <rect x="52" y="478" width="338" height="8" rx="4" fill="#5e6065"/>
+  <rect x="52" y="508" width="188" height="8" rx="4" fill="#3f4145"/>
+</g>
+<text x="88" y="735" fill="url(#metal)" font-size="58" font-weight="700" font-family="Arial, sans-serif" letter-spacing="3">COLLECTOR ESSENTIALS</text>
+<text x="90" y="775" fill="#8f9298" font-size="20" font-family="Arial, sans-serif" letter-spacing="7">PROTECT / STORE / DISPLAY</text>
+</svg>
