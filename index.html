@@ -3,289 +3,313 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-
-  <title>hypetcg — Pokémon cards, boxes e PSA 10</title>
-  <meta name="description" content="Boxes Pokémon nacionais e internacionais, cards graduados PSA 10, acessórios e drops selecionados para quem vive o hobby.">
-  <meta name="theme-color" content="#050505">
-  <meta name="color-scheme" content="dark">
-  <link rel="canonical" href="https://hypetcg.github.io/">
-
-  <meta property="og:type" content="website">
-  <meta property="og:locale" content="pt_BR">
-  <meta property="og:site_name" content="hypetcg">
-  <meta property="og:title" content="hypetcg — Pokémon cards, boxes e PSA 10">
-  <meta property="og:description" content="Cards, boxes e colecionáveis escolhidos para quem entende o valor do hobby.">
-  <meta property="og:url" content="https://hypetcg.github.io/">
-  <meta property="og:image" content="https://hypetcg.github.io/assets/images/og-hypetcg.jpg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="hypetcg — Pokémon cards, boxes e PSA 10">
-  <meta name="twitter:description" content="Uma experiência para quem vive Pokémon como coleção, cultura e lifestyle.">
-  <meta name="twitter:image" content="https://hypetcg.github.io/assets/images/og-hypetcg.jpg">
-
+  <meta name="description" content="Entre para o grupo Hype TCG no WhatsApp e acompanhe novidades de Pokémon, Disney Lorcana, cartas graduadas PSA e produtos lacrados.">
+  <meta name="theme-color" content="#090a0c">
+  <title>Hype TCG | Entre para o grupo</title>
   <link rel="icon" href="favicon.ico" sizes="any">
-  <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-  <link rel="stylesheet" href="assets/css/style.css">
-  <script src="assets/js/main.js" defer></script>
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "hypetcg",
-    "url": "https://hypetcg.github.io/",
-    "logo": "https://hypetcg.github.io/assets/images/logo-hypetcg.jpg",
-    "description": "Loja brasileira especializada em Pokémon TCG, boxes lacradas, cards graduados PSA 10 e acessórios para colecionadores."
-  }
-  </script>
+  <style>
+    * {
+      box-sizing:border-box
+    }
+    body {
+      margin:0;
+      background:#090a0c;
+      color:#f5f5f5;
+      font:16px/1.6 system-ui,Arial,sans-serif
+    }
+    a {
+      color:inherit
+    }
+    main,header,footer {
+      max-width:1120px;
+      margin:auto;
+      padding:0 24px
+    }
+    header {
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      padding-top:18px;
+      padding-bottom:18px;
+      border-bottom:1px solid #27292e
+    }
+    header img {
+      width:76px;
+      border-radius:50%
+    }
+    header a {
+      text-decoration:none;
+      font-size:13px;
+      color:#b9bcc4
+    }
+    .hero {
+      display:grid;
+      grid-template-columns:1.05fr 1fr;
+      gap:42px;
+      align-items:center;
+      padding:64px 0
+    }
+    .eyebrow {
+      font-size:12px;
+      letter-spacing:3px;
+      font-weight:750;
+      color:#aeb5c0;
+      text-transform:uppercase
+    }
+    h1 {
+      font-size:clamp(42px,6vw,76px);
+      line-height:1.02;
+      letter-spacing:-.055em;
+      margin:18px 0 22px
+    }
+    h1 span {
+      color:#bfc5cf
+    }
+    p {
+      color:#b9bcc4
+    }
+    .cta {
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      gap:12px;
+      background:#25d366;
+      color:#071b10;
+      font-weight:850;
+      padding:17px 25px;
+      border-radius:9px;
+      text-decoration:none;
+      box-shadow:0 8px 32px #25d36620;
+      transition:transform .2s
+    }
+    .cta:hover {
+      transform:translateY(-2px);
+      background:#55e487
+    }
+    .cta:focus-visible,a:focus-visible {
+      outline:3px solid white;
+      outline-offset:4px
+    }
+    .hero p {
+      font-size:18px;
+      max-width:490px
+    }
+    .small {
+      font-size:12px;
+      color:#aeb5c0;
+      margin-top:12px
+    }
+    .visual {
+      position:relative;
+      border:1px solid #454850;
+      border-radius:18px;
+      overflow:hidden;
+      background:#17191f;
+      box-shadow:0 20px 80px #000
+    }
+    .visual img {
+      display:block;
+      width:100%;
+      height:240px;
+      object-fit:cover
+    }
+    .visual img+img {
+      height:190px;
+      border-top:2px solid #777
+    }
+    .strip {
+      display:flex;
+      flex-wrap:wrap;
+      justify-content:center;
+      gap:12px 35px;
+      border-block:1px solid #2b2d32;
+      padding:18px 0;
+      color:#c7cad1;
+      font-size:13px;
+      font-weight:700;
+      letter-spacing:1px
+    }
+    .section {
+      padding:58px 0
+    }
+    h2 {
+      font-size:clamp(28px,4vw,44px);
+      line-height:1.1;
+      letter-spacing:-.035em;
+      margin:10px 0 24px
+    }
+    .cards {
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:16px
+    }
+    .card {
+      background:#14161b;
+      border:1px solid #2e3138;
+      border-radius:13px;
+      overflow:hidden
+    }
+    .card img {
+      width:100%;
+      height:190px;
+      object-fit:cover;
+      display:block
+    }
+    .card div {
+      padding:20px
+    }
+    .card h3 {
+      margin:0;
+      font-size:21px
+    }
+    .card p {
+      margin:8px 0 0;
+      font-size:14px
+    }
+    .join {
+      text-align:center;
+      background:radial-gradient(ellipse at top,#282d36,#101216 70%);
+      border:1px solid #373b43;
+      border-radius:18px;
+      padding:42px 20px;
+      margin-bottom:48px
+    }
+    .join p {
+      max-width:550px;
+      margin:0 auto 24px
+    }
+    footer {
+      border-top:1px solid #27292e;
+      padding-top:22px;
+      padding-bottom:30px;
+      color:#aeb5c0;
+      font-size:12px;
+      display:flex;
+      justify-content:space-between;
+      gap:15px;
+      flex-wrap:wrap
+    }
+    .mobile {
+      display:none
+    }
+    @media(max-width:700px) {
+      header img {
+        width:58px
+      }
+      .hero {
+        grid-template-columns:1fr;
+        gap:28px;
+        padding:35px 0
+      }
+      .hero .cta {
+        width:100%
+      }
+      .visual img {
+        height:175px
+      }
+      .visual img+img {
+        height:130px
+      }
+      .cards {
+        grid-template-columns:1fr
+      }
+      .card img {
+        height:200px
+      }
+      .section {
+        padding:38px 0
+      }
+      .mobile {
+        display:block;
+        position:fixed;
+        bottom:0;
+        left:0;
+        right:0;
+        background:#090a0cf2;
+        padding:10px 16px calc(10px + env(safe-area-inset-bottom));
+        border-top:1px solid #333;
+        z-index:5
+      }
+      .mobile .cta {
+        width:100%;
+        padding:12px
+      }
+      body {
+        padding-bottom:80px
+      }
+    }
+    @media(prefers-reduced-motion:reduce) {
+      * {
+        transition:none!important
+      }
+    }
+  </style>
 </head>
 <body>
-  <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
-
-  <div class="site-noise" aria-hidden="true"></div>
-
-  <header class="site-header" data-header>
-    <div class="header-inner">
-      <a class="wordmark" href="#topo" aria-label="hypetcg — voltar ao topo">
-        <span>HYPE</span><small>TCG</small>
-      </a>
-
-      <nav class="desktop-nav" aria-label="Navegação principal">
-        <a href="#conceito">Conceito</a>
-        <a href="#curadoria">Curadoria</a>
-        <a href="#galeria">Seleção</a>
-      </nav>
-
-      <!-- TODO: substituir pelo link oficial da comunidade no WhatsApp -->
-      <a class="header-cta" href="#" data-placeholder-link="WhatsApp">Comunidade</a>
-
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menu">
-        <span></span>
-        <span></span>
-      </button>
-    </div>
-
-    <nav class="mobile-nav" id="mobile-menu" aria-label="Navegação móvel" hidden>
-      <a href="#conceito">Conceito</a>
-      <a href="#curadoria">Curadoria</a>
-      <a href="#galeria">Seleção</a>
-      <a href="#comunidade">Comunidade</a>
-    </nav>
+  <header>
+    <img src="assets/images/logo.webp" alt="Hype TCG">
+    <a href="https://www.instagram.com/hypetcg.com.br/" target="_blank" rel="noopener noreferrer">@hypetcg.com.br ↗</a>
   </header>
-
-  <main id="conteudo">
-    <section class="hero" id="topo" aria-labelledby="hero-title">
-      <div class="hero-grid" aria-hidden="true"></div>
-      <div class="hero-glow" aria-hidden="true"></div>
-
-      <div class="hero-content">
-        <p class="kicker reveal">Pokémon cards <span>•</span> sealed products <span>•</span> PSA 10</p>
-
-        <div class="hero-logo-wrap reveal">
-          <picture>
-            <source srcset="assets/images/logo-hypetcg.webp" type="image/webp">
-            <img class="hero-logo" src="assets/images/logo-hypetcg.jpg" width="876" height="690" alt="Logo hypetcg em metal prateado com um dragão sobre a palavra HYPE">
-          </picture>
-        </div>
-
-        <h1 id="hero-title" class="reveal">Cards, boxes e colecionáveis escolhidos para quem entende o valor do hobby.</h1>
-        <p class="hero-lead reveal">Uma experiência para quem vive Pokémon como coleção, cultura e lifestyle.</p>
-
-        <div class="hero-actions reveal">
-          <!-- TODO: substituir pelo link oficial da comunidade no WhatsApp -->
-          <a class="button button-primary" href="#" data-placeholder-link="WhatsApp">Entrar na comunidade</a>
-          <!-- TODO: substituir pelo perfil oficial do Instagram -->
-          <a class="button button-secondary" href="#" data-placeholder-link="Instagram">Seguir no Instagram</a>
-        </div>
-
-        <div class="launch-line reveal">
-          <span class="launch-dot" aria-hidden="true"></span>
-          <span>Loja especializada</span>
-          <strong>Pokémon TCG</strong>
-        </div>
+  <main>
+    <section class="hero">
+      <div>
+        <div class="eyebrow">Para quem vive o colecionismo</div>
+        <h1>Sua próxima grande carta <span>está aqui.</span></h1>
+        <p>Pokémon, Disney Lorcana, cartas graduadas e produtos lacrados. Faça parte da comunidade Hype TCG e acompanhe nossas novidades direto no WhatsApp.</p>
+        <a class="cta" href="https://chat.whatsapp.com/CpoiIA3yB8R5bRvczwyYsc" target="_blank" rel="noopener noreferrer">◉ Entrar no grupo do WhatsApp →</a>
+        <div class="small">Acesso direto ao grupo oficial da Hype TCG.</div>
       </div>
-
-      <a class="scroll-cue" href="#conceito" aria-label="Conhecer o conceito da hypetcg">
-        <span>Scroll</span>
-        <i aria-hidden="true"></i>
-      </a>
-    </section>
-
-
-    <section class="concept-section" id="conceito" aria-labelledby="concept-title">
-      <div class="section-shell">
-        <div class="section-heading reveal">
-          <p class="section-index">01 / Conceito</p>
-          <h2 id="concept-title">Uma forma diferente de viver o hobby.</h2>
-        </div>
-
-        <div class="concept-grid">
-          <div class="concept-copy reveal">
-            <p>A hypetcg conecta colecionadores a produtos Pokémon selecionados no Brasil e no exterior.</p>
-            <p>Boxes lacradas, cards PSA 10, acessórios e seleções pensadas para quem não vê o colecionismo apenas como compra, mas como cultura, comunidade e lifestyle.</p>
-          </div>
-
-          <blockquote class="statement reveal">
-            <span>“</span>
-            Não é apenas sobre abrir packs. É sobre o que você escolhe colecionar.
-          </blockquote>
-        </div>
+      <div class="visual">
+        <img src="assets/images/graded.webp" alt="Cartas Pokémon e Lorcana graduadas PSA">
+        <img src="assets/images/pokemon.webp" alt="Cartas colecionáveis Pokémon">
       </div>
     </section>
-
-    <section class="launch-section" id="curadoria" aria-labelledby="launch-title">
-      <div class="section-shell">
-        <div class="section-heading reveal">
-          <p class="section-index">02 / Curadoria</p>
-          <h2 id="launch-title">O que você encontra na hypetcg.</h2>
-          <p class="section-intro">Produtos escolhidos no Brasil e no exterior para diferentes formas de viver o hobby.</p>
-        </div>
-
-        <div class="product-list">
-          <article class="product-item reveal">
-            <div class="product-number">01</div>
-            <div class="product-title">
-              <p>Sealed</p>
-              <h3>Boxes e packs</h3>
-            </div>
-            <p class="product-description">Produtos Pokémon lacrados, nacionais e internacionais, selecionados para quem busca variedade, novidades e acesso a diferentes mercados.</p>
-            <span class="product-tag">National • International</span>
-          </article>
-
-          <article class="product-item reveal">
-            <div class="product-number">02</div>
-            <div class="product-title">
-              <p>Graded</p>
-              <h3>Pokémon PSA 10</h3>
-            </div>
-            <p class="product-description">Cards graduados escolhidos por personagem, arte, raridade e relevância dentro do hobby.</p>
-            <span class="product-tag">Authenticated • Graded</span>
-          </article>
-
-          <article class="product-item reveal">
-            <div class="product-number">03</div>
-            <div class="product-title">
-              <p>Essentials</p>
-              <h3>Acessórios</h3>
-            </div>
-            <p class="product-description">Produtos para proteger, armazenar, organizar e expor sua coleção com segurança.</p>
-            <span class="product-tag">Protect • Store • Display</span>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="gallery-section" id="galeria" aria-labelledby="gallery-title">
-      <div class="section-shell">
-        <div class="section-heading gallery-heading reveal">
+    <div class="strip">
+      <span>POKÉMON</span>
+      <span>DISNEY LORCANA</span>
+      <span>PSA GRADED</span>
+      <span>TCG</span>
+    </div>
+    <section class="section">
+      <div class="eyebrow">Explore o universo Hype</div>
+      <h2>O que você encontra por aqui</h2>
+      <div class="cards">
+        <article class="card">
+          <img src="assets/images/graded.webp" alt="Cartas graduadas">
           <div>
-            <p class="section-index">03 / Seleção</p>
-            <h2 id="gallery-title">Hype selection.</h2>
+            <h3>Cartas graduadas</h3>
+            <p>Peças certificadas pela PSA para elevar o nível da sua coleção.</p>
           </div>
-          <p class="section-intro">Produtos, categorias e referências que representam a curadoria hypetcg.</p>
-        </div>
-
-        <div class="gallery-grid">
-          <figure class="gallery-card gallery-card-wide reveal">
-            <img src="assets/images/gallery/sealed-international.svg" width="1200" height="900" alt="Placeholder para boxes Pokémon internacionais" loading="lazy">
-            <figcaption>
-              <span>01</span>
-              <strong>International sealed</strong>
-              <small>Boxes e produtos selecionados no exterior.</small>
-            </figcaption>
-          </figure>
-
-          <figure class="gallery-card reveal">
-            <img src="assets/images/gallery/psa10-selection.svg" width="1200" height="900" alt="Placeholder para cards Pokémon graduados PSA 10" loading="lazy">
-            <figcaption>
-              <span>02</span>
-              <strong>PSA 10 selection</strong>
-              <small>Cards graduados para coleções criteriosas.</small>
-            </figcaption>
-          </figure>
-
-          <figure class="gallery-card reveal">
-            <img src="assets/images/gallery/japanese-drop.svg" width="1200" height="900" alt="Placeholder para boxes Pokémon japonesas" loading="lazy">
-            <figcaption>
-              <span>03</span>
-              <strong>Japanese drop</strong>
-              <small>Produtos japoneses e edições especiais.</small>
-            </figcaption>
-          </figure>
-
-          <figure class="gallery-card reveal">
-            <img src="assets/images/gallery/collector-essentials.svg" width="1200" height="900" alt="Placeholder para acessórios de coleção Pokémon" loading="lazy">
-            <figcaption>
-              <span>04</span>
-              <strong>Collector essentials</strong>
-              <small>Proteção, armazenamento e exposição.</small>
-            </figcaption>
-          </figure>
-
-          <figure class="gallery-card gallery-card-wide reveal">
-            <img src="assets/images/gallery/hype-selection.svg" width="1200" height="900" alt="Placeholder para a seleção de produtos da hypetcg" loading="lazy">
-            <figcaption>
-              <span>05</span>
-              <strong>Hype selection</strong>
-              <small>Curadoria que acompanha o ritmo do hobby.</small>
-            </figcaption>
-          </figure>
-        </div>
+        </article>
+        <article class="card">
+          <img src="assets/images/pokemon.webp" alt="Pokémon TCG">
+          <div>
+            <h3>Pokémon TCG</h3>
+            <p>Booster Boxes, ETBs, coleções especiais e produtos premium nacionais e importados.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="assets/images/collection.webp" alt="Universo de cartas colecionáveis">
+          <div>
+            <h3>Lorcana e muito mais</h3>
+            <p>Disney Lorcana, outros TCGs, sleeves, deck boxes e acessórios para colecionadores.</p>
+          </div>
+        </article>
       </div>
     </section>
-
-    <section class="community-section" id="comunidade" aria-labelledby="community-title">
-      <div class="section-shell">
-        <div class="community-frame reveal">
-          <div class="community-watermark" aria-hidden="true">HYPE</div>
-          <p class="section-index">04 / Comunidade</p>
-          <h2 id="community-title">Faça parte da comunidade.</h2>
-          <p>Entre para a comunidade hypetcg e receba novidades sobre produtos importados, boxes lacradas, cards PSA 10 e conteúdos para colecionadores.</p>
-
-          <div class="community-actions">
-            <!-- TODO: substituir pelo link oficial da comunidade no WhatsApp -->
-            <a class="button button-primary" href="#" data-placeholder-link="WhatsApp">Entrar na comunidade</a>
-            <!-- TODO: substituir pelo perfil oficial do Instagram -->
-            <a class="button button-secondary" href="#" data-placeholder-link="Instagram">Seguir no Instagram</a>
-          </div>
-        </div>
-      </div>
+    <section class="join">
+      <div class="eyebrow">Conecte-se à comunidade</div>
+      <h2>O próximo passo da sua coleção começa aqui.</h2>
+      <p>Acompanhe produtos, novidades e oportunidades da Hype TCG em um só lugar.</p>
+      <a class="cta" href="https://chat.whatsapp.com/CpoiIA3yB8R5bRvczwyYsc" target="_blank" rel="noopener noreferrer">Entrar no grupo do WhatsApp →</a>
     </section>
   </main>
-
-  <footer class="site-footer">
-    <div class="section-shell footer-grid">
-      <div>
-        <a class="footer-wordmark" href="#topo">HYPE <span>TCG</span></a>
-        <p>Pokémon TCG • Sealed • PSA 10 • Accessories</p>
-      </div>
-
-      <div class="footer-launch">
-        <span>Curadoria</span>
-        <strong>Brasil • Exterior</strong>
-      </div>
-
-      <div class="footer-links">
-        <!-- TODO: substituir pelos links oficiais -->
-        <a href="#" data-placeholder-link="WhatsApp">Comunidade</a>
-        <a href="#" data-placeholder-link="Instagram">Instagram</a>
-        <a href="#topo">Voltar ao topo</a>
-      </div>
-    </div>
-
-    <div class="section-shell footer-legal">
-      <p>© <span data-current-year>2026</span> hypetcg. Todos os direitos reservados.</p>
-      <p>Pokémon e suas marcas relacionadas pertencem aos seus respectivos proprietários. A hypetcg é uma loja independente.</p>
-    </div>
+  <footer>
+    <span>HYPE TCG • Rio de Janeiro, Brasil</span>
+    <a href="https://www.instagram.com/hypetcg.com.br/" target="_blank" rel="noopener noreferrer">Instagram oficial</a>
   </footer>
-
-  <div class="toast" role="status" aria-live="polite" aria-atomic="true" data-toast></div>
+  <div class="mobile">
+    <a class="cta" href="https://chat.whatsapp.com/CpoiIA3yB8R5bRvczwyYsc" target="_blank" rel="noopener noreferrer">Entrar no grupo do WhatsApp →</a>
+  </div>
 </body>
 </html>
