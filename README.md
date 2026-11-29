@@ -9,6 +9,8 @@ A homepage recria a página em [whatsapp-6hz.pages.dev](https://whatsapp-6hz.pag
 ```text
 /
 ├── index.html
+├── grupo-de-whatsapp/
+│   └── index.html
 ├── favicon.ico
 ├── CNAME
 ├── .nojekyll
@@ -24,6 +26,8 @@ A homepage recria a página em [whatsapp-6hz.pages.dev](https://whatsapp-6hz.pag
     └── assets/
 ```
 
+A mesma landing page também abre em `/grupo-de-whatsapp` e `/grupo-de-whatsapp/`. O HTML dessa pasta aponta para as imagens em `/assets/images/`, sem uma segunda cópia dos arquivos.
+
 A homepage anterior (curadoria, galeria e comunidade) está preservada em `legacy/` e continua abrindo em `/legacy/`.
 
 ## Visualizar localmente
@@ -32,7 +36,7 @@ A homepage anterior (curadoria, galeria e comunidade) está preservada em `legac
 python -m http.server 8000
 ```
 
-Depois, acesse `http://localhost:8000`. A versão anterior fica em `http://localhost:8000/legacy/`.
+Depois, acesse `http://localhost:8000`. O mesmo conteúdo fica em `http://localhost:8000/grupo-de-whatsapp/`. A versão anterior fica em `http://localhost:8000/legacy/`.
 
 ## Publicar no GitHub Pages
 
