@@ -242,6 +242,29 @@
       margin:8px 0 0;
       font-size:14px
     }
+    #produtos h2 {
+      margin-bottom:14px
+    }
+    .catalog-link {
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      margin:0 0 22px;
+      padding:14px 18px;
+      border-radius:9px;
+      border:1px solid #3a3e46;
+      background:#14161b;
+      color:#f5f5f5;
+      font-weight:750;
+      font-size:15px;
+      text-decoration:none;
+      transition:border-color .2s,color .2s,transform .2s
+    }
+    .catalog-link:hover {
+      border-color:#25d366;
+      color:#55e487;
+      transform:translateY(-2px)
+    }
     .whatsapp-panel {
       display:flex;
       flex-direction:column;
@@ -331,6 +354,10 @@
       .product-copy {
         flex-basis:auto
       }
+      .catalog-link {
+        display:flex;
+        width:100%
+      }
       .section {
         padding:38px 0
       }
@@ -415,6 +442,7 @@
     <section class="section" id="produtos">
       <div class="eyebrow">Produtos</div>
       <h2>As peças que estão com a gente</h2>
+      <a class="catalog-link" href="/produtos/">Ver catálogo completo →</a>
       <div class="products-layout">
         <div class="product-list">
           <article class="product">
