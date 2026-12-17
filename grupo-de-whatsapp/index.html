@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Entre para o grupo Hype TCG no WhatsApp e acompanhe novidades de Pokémon, Disney Lorcana, cartas graduadas PSA e produtos lacrados.">
+  <meta name="description" content="Entre para o grupo Hype TCG no WhatsApp. Cartas graduadas PSA, coleção de 30 anos de Pokémon, Disney Lorcana e produtos lacrados — consulte disponibilidade e valores.">
   <meta name="theme-color" content="#090a0c">
   <title>Hype TCG | Entre para o grupo</title>
   <!-- Root-absolute so /grupo-de-whatsapp and /grupo-de-whatsapp/ share /assets/images. -->
@@ -179,6 +179,99 @@
       max-width:550px;
       margin:0 auto 24px
     }
+    .products-layout {
+      display:grid;
+      grid-template-columns:minmax(0,1.45fr) minmax(300px,.9fr);
+      gap:18px;
+      align-items:stretch
+    }
+    .product-list {
+      display:grid;
+      gap:14px
+    }
+    .product {
+      display:flex;
+      flex-wrap:wrap;
+      align-items:center;
+      gap:14px 16px;
+      background:#14161b;
+      border:1px solid #2e3138;
+      border-radius:13px;
+      padding:14px
+    }
+    .product-media {
+      box-sizing:content-box;
+      flex:0 0 auto;
+      width:220px;
+      height:160px;
+      border-radius:10px;
+      overflow:hidden;
+      background:#101216;
+      border:1px solid #2a2d34
+    }
+    .product-media img {
+      display:block;
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      object-position:center center
+    }
+    .product-media-graded img {
+      object-position:center 32%
+    }
+    .product-media-pokemon img {
+      object-position:center 48%
+    }
+    .product-copy {
+      flex:1 1 190px;
+      min-width:0
+    }
+    .product-kicker {
+      font-size:11px;
+      letter-spacing:1.5px;
+      font-weight:750;
+      text-transform:uppercase;
+      color:#aeb5c0
+    }
+    .product h3 {
+      margin:4px 0 0;
+      font-size:20px;
+      letter-spacing:-.02em
+    }
+    .product p {
+      margin:8px 0 0;
+      font-size:14px
+    }
+    .whatsapp-panel {
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      background:radial-gradient(ellipse at top,#214a36,#101216 70%);
+      border:1px solid #2f8a56;
+      border-radius:18px;
+      padding:32px 24px;
+      box-shadow:0 18px 60px #000a
+    }
+    .whatsapp-panel .eyebrow {
+      color:#55e487
+    }
+    .whatsapp-panel h3 {
+      font-size:clamp(26px,3vw,36px);
+      line-height:1.1;
+      letter-spacing:-.035em;
+      margin:10px 0 14px
+    }
+    .whatsapp-panel p {
+      margin:0 0 22px;
+      font-size:15px
+    }
+    .whatsapp-panel .cta {
+      align-self:flex-start;
+      text-align:center
+    }
+    .whatsapp-panel .small {
+      margin:14px 0 0
+    }
     footer {
       border-top:1px solid #27292e;
       padding-top:22px;
@@ -192,6 +285,14 @@
     }
     .mobile {
       display:none
+    }
+    @media(max-width:860px) {
+      .products-layout {
+        grid-template-columns:1fr
+      }
+      .whatsapp-panel .cta {
+        align-self:stretch
+      }
     }
     @media(max-width:700px) {
       header img {
@@ -216,6 +317,19 @@
       }
       .card img {
         height:200px
+      }
+      .product {
+        flex-direction:column;
+        align-items:stretch;
+        gap:12px
+      }
+      .product-media {
+        align-self:center;
+        width:248px;
+        height:180px
+      }
+      .product-copy {
+        flex-basis:auto
       }
       .section {
         padding:38px 0
@@ -296,6 +410,51 @@
             <p>Disney Lorcana, outros TCGs, sleeves, deck boxes e acessórios para colecionadores.</p>
           </div>
         </article>
+      </div>
+    </section>
+    <section class="section" id="produtos">
+      <div class="eyebrow">Produtos</div>
+      <h2>As peças que estão com a gente</h2>
+      <div class="products-layout">
+        <div class="product-list">
+          <article class="product">
+            <div class="product-media product-media-graded">
+              <img src="/assets/images/cartas-graduadas.webp" width="720" height="960" alt="Carta Mega Gengar ex Special Art Rare graduada PSA 10 Gem Mint, em estojo sobre um suporte" loading="lazy" decoding="async">
+            </div>
+            <div class="product-copy">
+              <div class="product-kicker">PSA 10 · Gem Mint</div>
+              <h3>Cartas Graduadas</h3>
+              <p>Mega Gengar ex Special Art Rare, nota PSA 10. Pronta entrega, com envio para todo o Brasil ou retirada no Rio de Janeiro.</p>
+            </div>
+          </article>
+          <article class="product">
+            <div class="product-media product-media-pokemon">
+              <img src="/assets/images/pokemon-30-anos.webp" width="880" height="909" alt="Coleção japonesa de 30 anos de Pokémon com promos de Espeon e Umbreon, deck box e boosters 30th Celebration" loading="lazy" decoding="async">
+            </div>
+            <div class="product-copy">
+              <div class="product-kicker">Japão · 30 anos</div>
+              <h3>Coleção 30 Anos de Pokémon</h3>
+              <p>Promos de Espeon e Umbreon, deck box da 30th Celebration e boosters lacrados da coleção japonesa de aniversário.</p>
+            </div>
+          </article>
+          <article class="product">
+            <div class="product-media product-media-lorcana">
+              <img src="/assets/images/lorcana.webp" width="497" height="361" alt="Cartas Disney Lorcana de Mickey Mouse e Minnie Mouse" loading="lazy" decoding="async">
+            </div>
+            <div class="product-copy">
+              <div class="product-kicker">Disney</div>
+              <h3>Lorcana</h3>
+              <p>Cartas Disney Lorcana de Mickey Mouse e Minnie Mouse. Consulte a disponibilidade no WhatsApp.</p>
+            </div>
+          </article>
+        </div>
+        <aside class="whatsapp-panel">
+          <div class="eyebrow">Chame agora</div>
+          <h3>Fale com a gente no WhatsApp</h3>
+          <p>Disponibilidade, valores e pedidos. O grupo oficial da Hype TCG é o canal para falar direto com a loja.</p>
+          <a class="cta" href="https://chat.whatsapp.com/CpoiIA3yB8R5bRvczwyYsc" target="_blank" rel="noopener noreferrer">◉ Chamar no WhatsApp →</a>
+          <div class="small">Envio para todo o Brasil ou retirada no Rio de Janeiro.</div>
+        </aside>
       </div>
     </section>
     <section class="join">
