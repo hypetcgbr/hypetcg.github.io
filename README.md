@@ -17,6 +17,8 @@ A homepage recria a página em [whatsapp-6hz.pages.dev](https://whatsapp-6hz.pag
 ├── CNAME
 ├── .nojekyll
 ├── assets/
+│   ├── produtos-data.js
+│   ├── produtos-catalog.js
 │   └── images/
 │       ├── logo.webp
 │       ├── graded.webp
@@ -34,9 +36,9 @@ A homepage recria a página em [whatsapp-6hz.pages.dev](https://whatsapp-6hz.pag
 
 A mesma landing page também abre em `/grupo-de-whatsapp` e `/grupo-de-whatsapp/`. O HTML dessa pasta aponta para as imagens em `/assets/images/`, sem uma segunda cópia dos arquivos.
 
-A seção **Produtos** mostra cartas graduadas, a coleção de 30 anos de Pokémon e Lorcana, com um convite para o mesmo grupo de WhatsApp ao lado. As fotos novas também usam caminhos `/assets/images/`, então as duas URLs carregam os mesmos arquivos. O link "Ver catálogo completo" abre `/produtos/`.
+A homepage traz o catálogo completo na seção **Produtos**, ao lado do convite para o WhatsApp. A página `/grupo-de-whatsapp/` continua como landing do grupo e aponta para `/produtos/` em "Ver catálogo completo".
 
-O catálogo em `produtos/index.html` lista cada item em estoque com a foto, o nome e um botão para verificar a disponibilidade no mesmo grupo de WhatsApp. As fotos ficam em `assets/images/produtos/`.
+O catálogo — foto, nome e botão para verificar a disponibilidade — vem de `assets/produtos-data.js`, usado pela homepage e por `produtos/index.html`. As fotos ficam em `assets/images/produtos/`.
 
 A homepage anterior (curadoria, galeria e comunidade) está preservada em `legacy/` e continua abrindo em `/legacy/`.
 
