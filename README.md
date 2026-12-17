@@ -19,7 +19,10 @@ A homepage recria a página em [whatsapp-6hz.pages.dev](https://whatsapp-6hz.pag
 │       ├── logo.webp
 │       ├── graded.webp
 │       ├── pokemon.webp
-│       └── collection.webp
+│       ├── collection.webp
+│       ├── cartas-graduadas.webp
+│       ├── pokemon-30-anos.webp
+│       └── lorcana.webp
 └── legacy/
     ├── index.html
     ├── favicon.ico
@@ -27,6 +30,8 @@ A homepage recria a página em [whatsapp-6hz.pages.dev](https://whatsapp-6hz.pag
 ```
 
 A mesma landing page também abre em `/grupo-de-whatsapp` e `/grupo-de-whatsapp/`. O HTML dessa pasta aponta para as imagens em `/assets/images/`, sem uma segunda cópia dos arquivos.
+
+A seção **Produtos** mostra cartas graduadas, a coleção de 30 anos de Pokémon e Lorcana, com um convite para o mesmo grupo de WhatsApp ao lado. As fotos novas também usam caminhos `/assets/images/`, então as duas URLs carregam os mesmos arquivos.
 
 A homepage anterior (curadoria, galeria e comunidade) está preservada em `legacy/` e continua abrindo em `/legacy/`.
 
