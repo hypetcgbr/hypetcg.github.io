@@ -217,6 +217,22 @@ window.HYPE_PRODUTOS = [
     "height": 500
   },
   {
+    "id": "etb-pitch-black",
+    "category": "produtos",
+    "name": "ETB Pitch Black (Inglês)",
+    "image": "etb-pitch-black.webp",
+    "width": 500,
+    "height": 477
+  },
+  {
+    "id": "etb-delta-reign",
+    "category": "produtos",
+    "name": "ETB Delta Reign (Inglês)",
+    "image": "etb-delta-reign.webp",
+    "width": 500,
+    "height": 477
+  },
+  {
     "id": "pokemon-center-tohoku-special",
     "category": "produtos",
     "name": "Pokémon Center Tohoku Special (Japonês)",
